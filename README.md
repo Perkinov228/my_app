@@ -21,7 +21,7 @@
 ## Установка и запуск
 
 ```bash
-git clone [https://github.com/Perkinov228/my_app)]
+git clone [https://github.com/Perkinov228/my_app]
 cd my_app
 python -m venv .venv
 .venv\Scripts\activate        # Windows

@@ -22,7 +22,7 @@
 
 ```bash
 git clone [https://github.com/Perkinov228/my_app)]
-cd 
+cd my_app
 python -m venv .venv
 .venv\Scripts\activate        # Windows
 source .venv/bin/activate     # Linux / macOS
